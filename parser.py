@@ -1,20 +1,6 @@
 import requests
 import xml.etree.ElementTree as et
 from datetime import datetime
-def get_usd_data():
-    url = "https://www.cbr-xml-daily.ru/daily_json.js"
-    response = requests.get(url)
-    response.raise_for_status()
-    data=response.json()
-    usd=data['Valute']['USD']
-    date=data['Date']
-    nominal=usd['Nominal']
-    rate=usd['Value']
-    return{
-        "date":date,
-        "nominal":nominal,
-        "rate":rate
-    }
 def get_usd_history(start_date,end_date):
     url="https://www.cbr.ru/scripts/XML_dynamic.asp"
     params={
