@@ -1,0 +1,2 @@
+request==2.34.2
+matplotlib==3.11.2 
