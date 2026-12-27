@@ -84,4 +84,4 @@ https://www.cbr.ru/
 ![Тёмная тема](screenshots/dark_mode.png)
 
 ### Просмотр недельной динамики
-![Недельный график](screenshots/week.png)
+![Недельный график](screenshots/weeks.png)
