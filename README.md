@@ -45,8 +45,7 @@ USD_Tracker/
 
 1. Клонирование репозитория
 
-git clone YOUR_REPOSITORY_URL
-cd USD_Tracker
+git clone https://github.com/imm0rtal99/USD-Tracker.git
 
 2. Создание виртуального окружения
 
